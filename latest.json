@@ -1,7 +1,7 @@
 {
   "meta": {
     "month": "2026-11",
-    "updatedAt": "2026-12-04T08:37:16.558Z",
+    "updatedAt": "2026-12-04T08:37:24.695Z",
     "updatedBy": "Ruben"
   },
   "revenus": {
@@ -141,7 +141,7 @@
         {
           "id": "eva-1782469027830",
           "label": "Livret LDDS SG  - Vacance ",
-          "montant": 2890
+          "montant": 760
         }
       ]
     },
