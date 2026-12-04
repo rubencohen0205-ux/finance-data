@@ -1,7 +1,7 @@
 {
   "meta": {
     "month": "2026-11",
-    "updatedAt": "2026-12-04T08:48:29.065Z",
+    "updatedAt": "2026-12-04T08:48:37.043Z",
     "updatedBy": "Ruben"
   },
   "revenus": {
@@ -198,7 +198,7 @@
         "label": "Eléctricité & Gaz",
         "montant": 134,
         "cat": "logement",
-        "paid": true,
+        "paid": false,
         "jour": 5
       },
       {
