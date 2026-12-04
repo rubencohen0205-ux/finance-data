@@ -1,7 +1,7 @@
 {
   "meta": {
     "month": "2026-11",
-    "updatedAt": "2026-12-04T08:37:56.291Z",
+    "updatedAt": "2026-12-04T08:48:05.176Z",
     "updatedBy": "Ruben"
   },
   "revenus": {
@@ -106,7 +106,7 @@
       ]
     },
     "eva": {
-      "ccf": 1963,
+      "ccf": 280,
       "sgCourant": 0,
       "epargne": 0,
       "livretA": 0,
